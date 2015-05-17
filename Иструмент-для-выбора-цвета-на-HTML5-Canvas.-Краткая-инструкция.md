@@ -6,20 +6,13 @@
 
 Использование
 
-<!DOCTYPE html>
-<html lang="en">
-    <head>        
-        <title>{site-title}</title>
-        <meta charset="UTF-8">
-        <script src="../html5kellycolorpicker.min.js"></script>
-        <style>body {background : #d4d4d4; padding-top: 12px; text-align : center;} input{border: 0px;}</style>
-    </head>
-    <body>         
-        <canvas id="picker"></canvas><br>
-        <input id="color">           
-        <script>
-            new KellyColorPicker({place : 'picker', input : 'color', size : 150});            
-        </script> 
-    </body> 
-</html>
+HTML
 
+        <canvas id="picker"></canvas>
+        <input id="color"> 
+
+JavaScript
+
+        new KellyColorPicker({place : 'picker', input : 'color', size : 150});
+
+[Готовый пример минимальной странички](https://github.com/NC22/HTML5-Color-Picker/blob/master/examples/attach_to_input.html)
