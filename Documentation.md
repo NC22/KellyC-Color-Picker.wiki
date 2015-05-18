@@ -1,3 +1,5 @@
+KellyColorPicker
+
 Simple example - attach color picker widget to an input tag ([open](https://github.com/NC22/HTML5-Color-Picker/blob/master/examples/attach_to_input.html))
 
 All posible init config options
@@ -48,7 +50,7 @@ All possible events
 
 Where
 
-_change _calls when color changed (by input or by set color in color picker)
+_change_ calls when color changed (by input or by set color in color picker)
 
 _mousemoverest_ move cursor in canvas element
 
@@ -68,25 +70,25 @@ _mouseuph_ hue drag cursor event end
 - _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
-_mousemovesv_ выполнение действия по выбору s и v
+_mousemovesv_ saturation and volume selector drag cursor event
 
-- _event_ оригинал события mousemove или touchmove
-- _handler_ указатель на KellyColorPicker
+- _event_ original mousemove or touchmove event 
+- _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
-_mouseupsv_ выполнение действия по выбору s и v завершено
+_mouseupsv_ saturation and volume selector drag cursor end
 
-- _event_ оригинал события mouseup или touchend
-- _handler_ указатель на KellyColorPicker
+- _event_ original mouseup or touchend event
+- _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
 _dot_ variable format - _{x : value, y : value};_ <br>
 
-Методы обекта KellyColorPicker
+Public methods for object KellyColorPicker<br>
 
-.setColorByHex(hex) - задать выбранный цвет в формате hex
-.addUserEvent(eventKey, event) - добавить пользовательское событие в по идентификатору eventKey (см. выше) event - пользовательская функция .removeUserEvent(eventKey) - удалить пользовательское событие по идентификатору
-.getCanvas() - возвращает DOM объект canvase. В случае если браузер не поддерживает HTML5, возвращает false
+.setColorByHex(hex) - set current color by hex string<br>
+.addUserEvent(eventKey, event) - add user callback. eventKey - event id, event - callback function<br> .removeUserEvent(eventKey) - remove user event.  eventKey - event id
+.getCanvas() - return DOM element canvas. If browser not support HTML5, return false
 .getCtx() - вернёт объект двумерного контекста для this.getCanvas. В случае если браузер не поддерживает HTML5, возвращает false
 .getInput() - возвращает DOM объект input, если задан, иначе false
 .getSvFig() - возвращает объек - фигура выбора saturation \ volume
