@@ -1,6 +1,4 @@
-Example
-
-Attach color picker widget to an input tag ([open](https://github.com/NC22/HTML5-Color-Picker/blob/master/examples/attach_to_input.html))
+Simple example - attach color picker widget to an input tag ([open](https://github.com/NC22/HTML5-Color-Picker/blob/master/examples/attach_to_input.html))
 
 All posible init config options
 
@@ -25,17 +23,17 @@ All posible init config options
 
 Parametrs description
 
-place (required) - Id or DomElement - container for canvas element or canvas element
-size side size in pixels. Widget has quad form. (200 by default)
-color begin color in hex format (#ffffff by default)
-method show method for set saturation and volume (brightness)
+**place **(required) - Id or DomElement - container for canvas element or canvas element
+**size **side size in pixels. Widget has quad form. (200 by default)
+**color **begin color in hex format (#ffffff by default)
+**method **show method for set saturation and volume (brightness)
 
-    triangle  triangle selector for saturation and volume
-    quad  square selector for saturation and volume (default)
+    - _triangle  _triangle selector for saturation and volume
+    - _quad  _square selector for saturation and volume (default)
 
-input Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)
-input_color set css option background-color for input element by current selected color (default true)
-userEvents array of user callbacks as id - callback. 
+**input **Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)
+**input_color** set css option background-color for input element by current selected color (default true)
+**userEvents **array of user callbacks as id - callback. 
 
 All possible events
 
@@ -48,19 +46,20 @@ All possible events
         mousemoverest : function(event, handler, dot) {}, 
     };
 
-Где в соответствии с идентификатором события
+Where
 
-change любое изменение цвета KellyColorPicker (вызов при инициализации начального цвета тоже учитывается)
-mousemoverest перемещение мыши над виджетом
+_change _calls when color changed (by input or by set color in color picker)
 
-    event оригинал события mousemove
-    handler указатель на KellyColorPicker
-    dot точка в которой на данный момент находится указатель в локальных координатах
+_mousemoverest _перемещение мыши над виджетом
+
+     - _event _original mousemove event 
+     - _handler _pointer KellyColorPicker
+     - _dot _point where mouse pointer is now (local coordinats)
 
 mousemoveh выполнение действия по выбору тона h
 
-    event оригинал события mousemove или touchmove
-    handler указатель на KellyColorPicker
+    -event оригинал события mousemove или touchmove
+     handler указатель на KellyColorPicker
     dot точка из оригинала события в локальных координатах
 
 mouseuph выполнение действия по выбору тона h завершено
