@@ -117,3 +117,6 @@ colorPickerQ.resize(colorPickerQ.getCanvas().width + 100);  // обновляе�
     нельзя кастомизировать стандартный курсор через data-uri (при наведении sv панел задается стандартный crosshair)
 
 Если браузер не поддерживает HTML5, блок place не изменяется, остается только валидатор input'a если он задан. сохраняется событие change при изменении input'a
+
+
+Post me email (torrenttvi[dog]gmail.com) if you find any mistakes in translation (English is not my native language)
