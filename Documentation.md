@@ -1,4 +1,3 @@
-KellyColorPicker
 
 Simple example - attach color picker widget to an input tag ([open](https://github.com/NC22/HTML5-Color-Picker/blob/master/examples/attach_to_input.html))
 
