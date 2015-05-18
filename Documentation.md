@@ -28,8 +28,8 @@ Parametrs description
 **color **begin color in hex format (#ffffff by default)
 **method **show method for set saturation and volume (brightness)
 
-    - _triangle  _triangle selector for saturation and volume
-    - _quad  _square selector for saturation and volume (default)
+- _triangle  _triangle selector for saturation and volume
+- _quad  _square selector for saturation and volume (default)
 
 **input **Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)
 **input_color** set css option background-color for input element by current selected color (default true)
@@ -52,9 +52,9 @@ _change _calls when color changed (by input or by set color in color picker)
 
 _mousemoverest _перемещение мыши над виджетом
 
-     - _event _original mousemove event 
-     - _handler _pointer KellyColorPicker
-     - _dot _point where mouse pointer is now (local coordinats)
+- _event _original mousemove event 
+- _handler _pointer KellyColorPicker
+- _dot _point where mouse pointer is now (local coordinats)
 
 mousemoveh выполнение действия по выбору тона h
 
