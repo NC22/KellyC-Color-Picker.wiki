@@ -50,37 +50,37 @@ Where
 
 _change _calls when color changed (by input or by set color in color picker)
 
-_mousemoverest _перемещение мыши над виджетом
+_mousemoverest_ move cursor in canvas element
 
-- _event _original mousemove event 
-- _handler _pointer KellyColorPicker
-- _dot _point where mouse pointer is now (local coordinats)
+- _event_ original mousemove event 
+- _handler_ pointer KellyColorPicker
+- _dot_ point where mouse pointer is now (local coordinats)
 
-mousemoveh выполнение действия по выбору тона h
+_mousemoveh_ hue drag cursor event
 
-    -event оригинал события mousemove или touchmove
-     handler указатель на KellyColorPicker
-    dot точка из оригинала события в локальных координатах
+- _event_ original mousemove or touchmove event 
+- _handler_ pointer KellyColorPicker
+- _dot_ point from original event (local coordinats)
 
-mouseuph выполнение действия по выбору тона h завершено
+_mouseuph_ hue drag cursor event end
 
-    event оригинал события mouseup или touchend
-    handler указатель на KellyColorPicker
-    dot точка из оригинала события в локальных координатах
+- _event_ original mouseup or touchend event
+- _handler_ pointer KellyColorPicker
+- _dot_ point from original event (local coordinats)
 
-mousemovesv выполнение действия по выбору s и v
+_mousemovesv_ выполнение действия по выбору s и v
 
-    event оригинал события mousemove или touchmove
-    handler указатель на KellyColorPicker
-    dot точка из оригинала события в локальных координатах
+- _event_ оригинал события mousemove или touchmove
+- _handler_ указатель на KellyColorPicker
+- _dot_ point from original event (local coordinats)
 
-mouseupsv выполнение действия по выбору s и v завершено
+_mouseupsv_ выполнение действия по выбору s и v завершено
 
-    event оригинал события mouseup или touchend
-    handler указатель на KellyColorPicker
-    dot точка из оригинала события в локальных координатах
+- _event_ оригинал события mouseup или touchend
+- _handler_ указатель на KellyColorPicker
+- _dot_ point from original event (local coordinats)
 
-Точка dot имеет формат {x : value, y : value};
+_dot_ variable format - _{x : value, y : value};_ <br>
 
 Методы обекта KellyColorPicker
 
