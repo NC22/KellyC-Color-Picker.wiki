@@ -21,19 +21,19 @@ All posible init config options
         }}
     );
 
-Parametrs description
+Parametrs description<br>
 
-**place **(required) - Id or DomElement - container for canvas element or canvas element
-**size **side size in pixels. Widget has quad form. (200 by default)
-**color **begin color in hex format (#ffffff by default)
-**method **show method for set saturation and volume (brightness)
+**place** (required) - Id or DomElement - container for canvas element or canvas element<br>
+**size** side size in pixels. Widget has quad form. (200 by default)<br>
+**color** begin color in hex format (#ffffff by default)<br>
+**method** show method for set saturation and volume (brightness)<br>
 
-- _triangle  _triangle selector for saturation and volume
-- _quad  _square selector for saturation and volume (default)
+- _triangle_ triangle selector for saturation and volume
+- _quad_ square selector for saturation and volume (default)
 
-**input **Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)
-**input_color** set css option background-color for input element by current selected color (default true)
-**userEvents **array of user callbacks as id - callback. 
+**input **Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)<br>
+**input_color** set css option background-color for input element by current selected color (default true)<br>
+**userEvents **array of user callbacks as id - callback.<br> 
 
 All possible events
 
