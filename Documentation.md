@@ -26,7 +26,7 @@ All posible init config options
 Parametrs description<br>
 
 **place** (required) - Id or DomElement - container for canvas element or canvas element<br>
-**size** side size in pixels. Widget has quad form. (200 by default)<br>
+**size** side size in pixels. Widget has square form. (200 by default)<br>
 **color** begin color in hex format (#ffffff by default)<br>
 **method** show method for set saturation and volume (brightness)<br>
 
