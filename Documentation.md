@@ -4,14 +4,14 @@ Attach color picker widget to an input tag ([open](https://github.com/NC22/HTML5
 
 All posible init config options
 
-var colorPickerT = new KellyColorPicker({ 
-    place : 'test-color-picker-triangle',    
-    input : 'test2',  
-    size : 150, 
-    color : '#ffffff',
-    method : 'triangle',
-    input_color : false,
-    userEvents : { change : function(self) {
+     var colorPickerT = new KellyColorPicker({ 
+         place : 'test-color-picker-triangle',    
+         input : 'test2',  
+         size : 150, 
+         color : '#ffffff',
+         method : 'triangle',
+         input_color : false,
+         userEvents : { change : function(self) {
             // set background color of input to current color of color picker
             if(self.getCurColorHsv().v < 0.5){
                 self.getInput().style.color = "#FFF";
