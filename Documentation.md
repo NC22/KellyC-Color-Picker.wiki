@@ -87,36 +87,19 @@ _dot_ variable format - _{x : value, y : value};_ <br>
 Public methods for object KellyColorPicker<br>
 
 .setColorByHex(hex) - set current color by hex string<br>
-.addUserEvent(eventKey, event) - add user callback. eventKey - event id, event - callback function<br> .removeUserEvent(eventKey) - remove user event.  eventKey - event id
-.getCanvas() - return DOM element canvas. If browser not support HTML5, return false
-.getCtx() - вернёт объект двумерного контекста для this.getCanvas. В случае если браузер не поддерживает HTML5, возвращает false
-.getInput() - возвращает DOM объект input, если задан, иначе false
-.getSvFig() - возвращает объек - фигура выбора saturation \ volume
-.getSvFigCursor() - получить объек - курсор фигуры выбора saturation \ volume
-.getWheel() - получить объект - кольцо hue. доступные параметры см. в примерах
-.getWheelCursor() - получить объект - курсор кольца hue. доступные параметры см. в примерах
-.getCurColorHsv() - возвращает текущий цвет в формате HSV . Возвращает массив {h : var, s : var, v : var};
-.getCurColorRgb() - возвращает текущий цвет в формате RGB . Возвращает массив {r : var, g : var, b : var};
-.getCurColorHex() - возвращает текущий цвет в формате HEX . Возращает строку
-.updateView(dropBuffer) - перерисовать виджет. Выставить dropBuffer = true если необходимо применить изменения размеров элементов виджета
-.resize(newSize) - изменить размер виджета на newSize (в пикселях)
-.destroy() - удалить элемент и объект, завершить все обработчики событий
-
-Пример масштабирования объекта и кастомизации пропорций
-
-colorPickerQ.getWheel().width += 6; // задаем размер кольца на 6 пикселей шире
-colorPickerQ.getSvFigCursor().radius += 2; // задаем радиус курсора sv на 2 пикселя больше
-colorPickerQ.getWheelCursor().height += 2; // высота прямоугольного курсора для кольца h
-colorPickerQ.resize(colorPickerQ.getCanvas().width + 100);  // обновляем виджет и делаем его больше на 100 пикселей
-// если не нужно выполнять масштабирование. Тогда можно использовать colorPickerQ.updateView(true);
-
-Примеры масштабирования \ редактирования \ удаления объекта представлены здесь
-
-Известные ограничения и замечания по IE :
-
-    нельзя кастомизировать стандартный курсор через data-uri (при наведении sv панел задается стандартный crosshair)
-
-Если браузер не поддерживает HTML5, блок place не изменяется, остается только валидатор input'a если он задан. сохраняется событие change при изменении input'a
-
+.addUserEvent(eventKey, event) - add user callback. eventKey - event id, event - callback function<br> .removeUserEvent(eventKey) - remove user event.  eventKey - event id<br>
+.getCanvas() - return DOM element canvas. If browser not support HTML5, return false<br>
+.getCtx() - return canvas context for .getCanvas(). If browser not support HTML5, return false<br>
+.getInput() - return DOM element if setted, else return false<br>
+.getSvFig() - return SVFig object (see test_create_and_destroy.html in folder 'examples')<br>
+.getSvFigCursor() - return SvFigCursor object (see test_create_and_destroy.html in folder 'examples')<br>
+.getWheel() - return Wheel object (see test_create_and_destroy.html in folder 'examples')<br>
+.getWheelCursor() - return WheelCursor object (see test_create_and_destroy.html in folder 'examples')<br>
+.getCurColorHsv() - return current color in HSV format. Return array {h : var, s : var, v : var};<br>
+.getCurColorRgb() - return current color in RGB format. Return array  {r : var, g : var, b : var};<br>
+.getCurColorHex() - return current color in HEX format. Return string<br>
+.updateView(dropBuffer) - redraw canvas. Set dropBuffer = true if you want to applay changes for SvFig, SvFigCursor, Wheel or WheelCursor size<br>
+.resize(newSize) - change widget (canvas) size (in pixels)<br>
+.destroy() - delete element, remove all events<br>
 
 Post me email (torrenttvi[dog]gmail.com) if you find any mistakes in translation (English is not my native language)
