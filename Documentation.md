@@ -12,7 +12,7 @@ All posible init config options
          method : 'triangle',
          input_color : false,
          userEvents : { change : function(self) {
-            // set background color of input to current color of color picker
+            // set background color for 'input' to current color of color picker
             if(self.getCurColorHsv().v < 0.5){
                 self.getInput().style.color = "#FFF";
             } else {
@@ -58,25 +58,25 @@ _mousemoverest_ move cursor in canvas element
 - _handler_ pointer KellyColorPicker
 - _dot_ point where mouse pointer is now (local coordinats)
 
-_mousemoveh_ hue drag cursor event
+_mousemoveh_ hue; drag cursor event
 
 - _event_ original mousemove or touchmove event 
 - _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
-_mouseuph_ hue drag cursor event end
+_mouseuph_ hue; drag cursor event end
 
 - _event_ original mouseup or touchend event
 - _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
-_mousemovesv_ saturation and volume selector drag cursor event
+_mousemovesv_ saturation and volume selector; drag cursor event
 
 - _event_ original mousemove or touchmove event 
 - _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
-_mouseupsv_ saturation and volume selector drag cursor end
+_mouseupsv_ saturation and volume selector; drag cursor end
 
 - _event_ original mouseup or touchend event
 - _handler_ pointer KellyColorPicker
