@@ -31,9 +31,9 @@ Parametrs description<br>
 - _triangle_ triangle selector for saturation and volume
 - _quad_ square selector for saturation and volume (default)
 
-**input **Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)<br>
+**input** Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)<br>
 **input_color** set css option background-color for input element by current selected color (default true)<br>
-**userEvents **array of user callbacks as id - callback.<br> 
+**userEvents** array of user callbacks as _id : callback_<br> 
 
 All possible events
 
