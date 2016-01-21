@@ -10,6 +10,8 @@ All posible init config options
          color : '#ffffff',
          method : 'triangle',
          input_color : false,
+         alpha : 1,
+         alpha_slider : false,
          userEvents : { change : function(self) {
             // set background color for 'input' to current color of color picker
             if(self.getCurColorHsv().v < 0.5){
