@@ -24,6 +24,7 @@ All posible init config options
 
 Parametrs description<br>
 
+
 **place** (required) - Id or DomElement - container for canvas element or canvas element<br>
 **size** side size in pixels. Widget has square form. (200 by default)<br>
 **color** begin color in hex format (#ffffff by default)<br>
@@ -35,6 +36,8 @@ Parametrs description<br>
 **input** Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)<br>
 **input_color** set css option background-color for input element by current selected color (default true)<br>
 **userEvents** array of user callbacks as _id : callback_<br> 
+**alpha** - float value from 0 to 1 - base value for alpha.  (1 by default) (>= v0.9)<br>
+**alpha_slider** - boolean - show transparency slider (false by default) (>= v0.9)<br>
 
 All possible events
 
@@ -45,6 +48,8 @@ All possible events
         mousemovesv : function(event, handler, dot) {}, 
         mouseupsv : function(event, handler, dot) {}, 
         mousemoverest : function(event, handler, dot) {}, 
+        mouseupalpha : function(event, handler, dot) {}, 
+        mousemovealpha : function(event, handler, dot) {}, 
     };
 
 Where
@@ -81,6 +86,18 @@ _mouseupsv_ saturation and volume selector; drag cursor end
 - _handler_ pointer KellyColorPicker
 - _dot_ point from original event (local coordinats)
 
+_mousemovealpha_ transparency slider; drag cursor event (>= v0.9)
+
+- _event_ original mousemove or touchmove event 
+- _handler_ pointer KellyColorPicker
+- _dot_ point from original event (local coordinats)
+
+_mouseupalpha_ transparency slider; drag cursor end (>= v0.9)
+
+- _event_ original mouseup or touchend event
+- _handler_ pointer KellyColorPicker
+- _dot_ point from original event (local coordinats)
+
 _dot_ variable format - _{x : value, y : value};_ <br>
 
 Public methods for object KellyColorPicker<br>
@@ -97,6 +114,10 @@ Public methods for object KellyColorPicker<br>
 .getCurColorHsv() - return current color in HSV format. Return array {h : var, s : var, v : var};<br>
 .getCurColorRgb() - return current color in RGB format. Return array  {r : var, g : var, b : var};<br>
 .getCurColorHex() - return current color in HEX format. Return string<br>
+.getCurColorRgba() - return current color in RGBA format. Return array {r : var, g : var, b : var, a : var}; (>= v0.9)<br>
+.getCurAlpha - return current alpha channel value (>= v0.9)<br>
+.setAlpha(newAlpha) - set new value for alpha channel value (>= v0.9)<br>
+
 .updateView(dropBuffer) - redraw canvas. Set dropBuffer = true if you want to applay changes for SvFig, SvFigCursor, Wheel or WheelCursor size<br>
 .resize(newSize) - change widget (canvas) size (in pixels)<br>
 .destroy() - delete element, remove all events<br>
