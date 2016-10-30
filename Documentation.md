@@ -44,7 +44,8 @@ Parametrs description<br>
 All possible events
 
     var events = { 
-        change : function(self) {}, 
+        updateinput : function(handler, input, manualEnter) {},
+        change : function(handler) {}, 
         mousemoveh : function(event, handler, dot) {}, 
         mouseuph : function(event, handler, dot) {}, 
         mousemovesv : function(event, handler, dot) {}, 
@@ -57,6 +58,8 @@ All possible events
 Where
 
 _change_ calls when color changed (by input or by set color in color picker)
+
+_updateInput_ calls on update color by input element. if user event 'updateinput' is setted and return false - prevent default updateInput behavior
 
 _mousemoverest_ move cursor in canvas element
 
