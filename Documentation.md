@@ -13,6 +13,7 @@ All posible init config options
          input_format : 'mixed', // or inputFormat (since v1.15)
          alpha : 1,
          alpha_slider : false, // or alphaSlider (since v1.15)
+         colorSaver : false,
          userEvents : { change : function(self) {
             // set background color for 'input' to current color of color picker
             if(self.getCurColorHsv().v < 0.5){
@@ -39,6 +40,7 @@ Options description<br>
 **input** Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)<br>
 **inputColor** set css option background-color for input element by current selected color (default true)<br>
 **inputFormat** set output format for input element : hex or rgba or mixed (default) - show as hex if alpha channel isnt set) (>= v0.9)<br>
+**colorSaver** enable color selectors from left and right side of color wheel (default false) (>= v1.15)<br>
 **resizeWith** Id or DomElement - an element for syncing size of canvas by this parent element (by smaller side of this element) (>= v1.15)<br>
 **methodSwitch** if true - show switch method button (default false) (>= v1.15)<br>
 **changeCursor** if false - disable updating cursor style, may be helpfull for compatibility reasons (default true) (>= v1.15)<br> 
