@@ -38,10 +38,10 @@ Options description<br>
 
 **input** Id or DomElement - input element. Sync with color picker current color in hex format (default not setted)<br>
 **inputColor** set css option background-color for input element by current selected color (default true)<br>
-**inputFormat** set output format for input element : hex or rgba or mixed (default) - show as hex if alpha channel isnt set)
-**resizeWith** Id or DomElement - an element for syncing size of canvas by this parent element (by smaller side of this element)
-**methodSwitch** if true - show switch method button (default false)
-**changeCursor** if false - disable updating cursor style, may be helpfull for compatibility reasons (default true)
+**inputFormat** set output format for input element : hex or rgba or mixed (default) - show as hex if alpha channel isnt set) (>= v0.9)<br>
+**resizeWith** Id or DomElement - an element for syncing size of canvas by this parent element (by smaller side of this element) (>= v1.15)<br>
+**methodSwitch** if true - show switch method button (default false) (>= v1.15)<br>
+**changeCursor** if false - disable updating cursor style, may be helpfull for compatibility reasons (default true) (>= v1.15)<br> 
 **userEvents** array of user callbacks as _id : callback_<br> 
 **alpha** - float value from 0 to 1 - base value for alpha.  (1 by default) (>= v0.9)<br>
 **alphaSlider** - boolean - show transparency slider (false by default) (>= v0.9)<br>
