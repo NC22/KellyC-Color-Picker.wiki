@@ -29,7 +29,7 @@ Options description<br>
 
 
 **place** (required) - Id or DomElement - container for canvas element or canvas element<br>
-**size** side size in pixels. Widget has square form. (200 by default)<br>
+**size** side size in pixels. Widget has square form if alpha block is disabled. (200 by default)<br>
 **color** begin color in hex format (#ffffff by default)<br>
 **method** show method for set saturation and volume (brightness)<br>
 
@@ -58,13 +58,25 @@ All possible events
         mousemoverest : function(event, handler, dot) {}, 
         mouseupalpha : function(event, handler, dot) {}, 
         mousemovealpha : function(event, handler, dot) {}, 
+        setmethod : function (handler, newMethod) {},
+        selectcolorsaver : function (handler, colorSaverObj) {},
     };
 
 Where
 
 _change_ calls when color changed (by input or by set color in color picker)
 
-_updateInput_ calls on update color by input element. if user event 'updateinput' is setted and return false - prevent default updateInput behavior
+_setmethod_ calls when display style changed (from 'triangle' to 'quad' or back) (>= v1.15)
+
+- _handler_ pointer KellyColorPicker
+- _newMethod_ new method name ('triangle' or 'quad')
+
+_selectcolorsaver_ calls on change selected colorsaver (>= v1.15)
+
+- _handler_ pointer KellyColorPicker
+- _colorSaverObj_ selected colorsaver object
+
+_updateInput_ calls on update color by input element. if user event 'updateinput' is setted and return false - prevent default updateInput behavior (>= v0.91)
 
 _mousemoverest_ move cursor in canvas element
 
