@@ -41,7 +41,7 @@ Options description<br>
 **inputColor** set css option background-color for input element by current selected color (default true)<br>
 **inputFormat** set output format for input element : hex or rgba or mixed (default) - show as hex if alpha channel isnt set) (>= v0.9)<br>
 **colorSaver** enable color selectors from left and right side of color wheel (default false) (>= v1.15)<br>
-**resizeWith** Id or DomElement or true - auto change "size" logic. An element for syncing size of canvas by this parent element. (by smaller side of this element, or by side setted in resizeSide). If setted value "true" - canvas output size will be setted to it self new dimensions (>= v1.15)<br>
+**resizeWith** Id or DomElement or true - auto change "size" logic. An element for syncing size of canvas by this parent element. (by smaller side of this element, or by side setted in resizeSide). If setted value "true" - canvas output size will be setted to it self new dimensions. This function may be replaced in future (>= v1.15)<br>
 **methodSwitch** if true - show switch method button (default false) (>= v1.15)<br>
 **changeCursor** if false - disable updating cursor style, may be helpfull for compatibility reasons (default true) (>= v1.15)<br> 
 **userEvents** array of user callbacks as _id : callback_<br> 
