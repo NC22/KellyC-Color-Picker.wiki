@@ -78,11 +78,11 @@ _selectcolorsaver_ calls on change selected colorsaver (>= v1.15)
 - _handler_ pointer KellyColorPicker
 - _colorSaverObj_ selected colorsaver object
 
-_updateInput_ calls on update color by input element. if user event 'updateinput' is setted and return false - prevent default updateInput behavior (>= v0.91)
+_updateInput_ calls on update color before update value in input element. If user event 'updateinput' is setted and return false - prevent update input value by default updateInput method behavior (>= v0.91)
 
 - _handler_ pointer KellyColorPicker
 - _input_ input domElement
-- _manualEnter_ return true if input value is changed manualy (typed in 'input' dom element)
+- _manualEnter_ return true if input value is changed manualy (typed in 'input' element)
 
 _mousemoverest_ move cursor in canvas element
 
