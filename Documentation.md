@@ -82,7 +82,7 @@ _updateInput_ calls on update color by input element. if user event 'updateinput
 
 - _handler_ pointer KellyColorPicker
 - _input_ input domElement
-- _manualEnter_ return true if input value is changed manualy
+- _manualEnter_ return true if input value is changed manualy (typed in 'input' dom element)
 
 _mousemoverest_ move cursor in canvas element
 
