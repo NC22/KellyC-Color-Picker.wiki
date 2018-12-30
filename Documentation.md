@@ -131,7 +131,7 @@ _dot_ variable format - _{x : value, y : value};_ <br>
 
 Public methods for object KellyColorPicker<br>
 
-.setColorByHex(hex) | setColor(color) - set current color in format of **color** option (since setColorByHex already accept color in different formats, since version 1.19 added synonym setColor(color))<br>
+.setColorByHex(hex) | setColor(color) - set current color in format of **color** option (synonym setColor added since version 1.19)<br>
 .setColorForColorSaver(color, side) - set color for color selector (if enabled by **colorSaver**), where side - "left" or "right", color - color in format of **color** option<br> 
 .addUserEvent(eventKey, event) - add user callback. eventKey - event id, event - callback function<br> .removeUserEvent(eventKey) - remove user event.  eventKey - event id<br>
 .getCanvas() - return DOM element canvas. If browser not support HTML5, return false<br>
