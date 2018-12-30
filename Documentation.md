@@ -32,7 +32,7 @@ Options description<br>
 
 **place** (required) - Id or DomElement - container for canvas element or canvas element<br>
 **size** side size in pixels of canvas output. Widget has square form if alpha block is disabled. (200 by default)<br>
-**color** begin color in hex format (#ffffff by default)<br>
+**color** begin color in hex format  or in format "rgb(r, g, b)" or "rgba(r, g, b, a)" (#ffffff by default)<br>
 **method** show method for set saturation and volume (brightness)<br>
 
 - _triangle_ triangle selector for saturation and volume
@@ -131,7 +131,8 @@ _dot_ variable format - _{x : value, y : value};_ <br>
 
 Public methods for object KellyColorPicker<br>
 
-.setColorByHex(hex) - set current color by hex string<br>
+.setColorByHex(hex) - set current color in format of **color** option<br>
+.setColorForColorSaver(color, side) - set color for color selector (if enabled by **colorSaver**), where side - "left" or "right", color - color in format of **color** option
 .addUserEvent(eventKey, event) - add user callback. eventKey - event id, event - callback function<br> .removeUserEvent(eventKey) - remove user event.  eventKey - event id<br>
 .getCanvas() - return DOM element canvas. If browser not support HTML5, return false<br>
 .getCtx() - return canvas context for .getCanvas(). If browser not support HTML5, return false<br>
