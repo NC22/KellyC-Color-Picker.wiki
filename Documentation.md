@@ -1,7 +1,7 @@
 
 Simple example - attach color picker widget to an input tag ([open](https://github.com/NC22/HTML5-Color-Picker/blob/master/examples/attach_to_input.html))
 
-All posible init config options
+Most of init config options
 
      var colorPickerT = new KellyColorPicker({ 
          place : 'test-color-picker-triangle',    
@@ -14,6 +14,7 @@ All posible init config options
          alpha : 1,
          alpha_slider : false, // or alphaSlider (since v1.15)
          colorSaver : false,
+         resizeWith : true, // auto redraw canvas on resize window
          userEvents : { change : function(self) {
             // set background color for 'input' to current color of color picker
             if(self.getCurColorHsv().v < 0.5){
