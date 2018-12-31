@@ -32,7 +32,7 @@ Options description<br>
 
 **place** (required) - Id or DomElement - container for canvas element or canvas element<br>
 **size** side size in pixels of canvas output. Widget has square form if alpha block is disabled. (200 by default)<br>
-**color** begin color in hex format (also any short format like "fff", "#fff") or in format "rgb(r, g, b)" or "rgba(r, g, b, a)" (#ffffff by default)<br>
+**color** initial color in hex format (accepts short format like "fff", "#fff") or in format "rgb(r, g, b)" or "rgba(r, g, b, a)" (#ffffff by default)<br>
 **method** show method for set saturation and volume (brightness)<br>
 
 - _triangle_ triangle selector for saturation and volume
