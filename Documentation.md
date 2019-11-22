@@ -133,6 +133,8 @@ Public methods for object KellyColorPicker<br>
 
 .setColorByHex(hex) | setColor(color) - set current color in format of **color** option (synonym setColor added since version 1.19)<br>
 .setColorForColorSaver(color, side) - set color for color selector (if enabled by **colorSaver**), where side - "left" or "right", color - color in format of **color** option<br> 
+.setColorSaver(side) - select color button where side - "left" or "right"<br>
+.getColorSaver(side) - get color button object where side - "left" or "right"<br>
 .addUserEvent(eventKey, event) - add user callback. eventKey - event id, event - callback function<br> .removeUserEvent(eventKey) - remove user event.  eventKey - event id<br>
 .getCanvas() - return DOM element canvas. If browser not support HTML5, return false<br>
 .getCtx() - return canvas context for .getCanvas(). If browser not support HTML5, return false<br>
